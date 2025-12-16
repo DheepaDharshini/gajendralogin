@@ -778,3 +778,244 @@ body {
     color: #8b3e12;
     box-shadow: 0 8px 22px rgba(139, 62, 18, 0.35);
 }
+
+/*Blog Section*/
+
+/* ================= BANNER ================= */
+.blog-banner {
+    position: relative;
+    background: url("images/blogbanner.jpg") center/cover no-repeat;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.banner-overlay {
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.banner-content p {
+    font-size: 18px;
+}
+/* ================= BLOG SECTION ================= */
+.blog-section {
+    padding: 60px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+    gap: 30px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 cards per row on tablets */
+    }
+}
+
+@media (max-width: 768px) {
+    .blog-grid {
+        grid-template-columns: 1fr; /* 1 card per row on mobile */
+    }
+
+    .banner-content h1 {
+        font-size: 36px;
+    }
+
+    .blog-content h3 {
+        font-size: 18px;
+    }
+}
+
+
+/* ================= BLOG CARD ================= */
+.blog-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.blog-image img {
+    width: 100%;
+    display: block;
+    height: 200px;
+    object-fit: cover;
+}
+
+.blog-content {
+    padding: 20px;
+}
+
+.blog-meta {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 10px;
+}
+
+.blog-meta .tag {
+    background: #642E13;
+    color: #fff;
+    padding: 3px 8px;
+    border-radius: 3px;
+    margin-right: 10px;
+}
+
+.blog-meta .date {
+    color: #666;
+}
+
+.blog-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.blog-content p {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.read-more {
+    text-decoration: none;
+    color: #642E13;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.read-more:hover {
+    color: #ff9800;
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .banner-content h1 {
+        font-size: 36px;
+    }
+
+    .blog-content h3 {
+        font-size: 18px;
+    }
+}
+
+/*Singe Blog Page*/
+
+/* ================= HERO ================= */
+.blog-hero img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+/* ================= CONTENT ================= */
+.blog-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 50px 20px 80px;
+}
+
+.blog-tag {
+  display: inline-block;
+  background: #5b2e08;
+  color: #fff;
+  padding: 5px 14px;
+  font-size: 14px;
+  border-radius: 4px;
+  margin-bottom: 18px;
+}
+
+.blog-container h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.blog-date {
+  font-size: 14px;
+  color: #8a6b4f;
+  margin-bottom: 30px;
+}
+
+.blog-container h2 {
+  font-size: 26px;
+  margin: 40px 0 15px;
+}
+
+.blog-container h3 {
+  font-size: 20px;
+  margin: 25px 0 10px;
+  text-decoration: none;
+}
+
+.blog-title-link {
+  text-decoration: none;
+  color:#5b2e08; /* keep your purple color */
+  font-weight: 600;
+}
+
+.blog-title-link:hover {
+  text-decoration: none; /* no underline on hover */
+  color: #b45309;
+}
+
+
+.blog-container p {
+  font-size: 17px;
+  margin-bottom: 18px;
+}
+
+.blog-container ul,
+.blog-container ol {
+  margin: 15px 0 25px 25px;
+}
+
+.blog-container li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.blog-end {
+  margin-top: 40px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .blog-container h1 {
+    font-size: 28px;
+  }
+
+  .blog-hero img {
+    height: 260px;
+  }
+}
