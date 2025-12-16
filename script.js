@@ -1,13 +1,41 @@
 document.addEventListener("DOMContentLoaded", function () {
 
-    /* ================= HEADER ================= */
-    const header = document.getElementById("header");
-    if (header) {
-        fetch("header.html")
-            .then(res => res.text())
-            .then(data => header.innerHTML = data)
-            .catch(err => console.error("Header error:", err));
-    }
+   /* ================= HEADER LOAD ================= */
+const headerWrapper = document.getElementById("header");
+
+if (headerWrapper) {
+    fetch("header.html")
+        .then(res => res.text())
+        .then(data => {
+            // Insert header content
+            headerWrapper.innerHTML = data;
+
+            /* ================= STICKY SCROLL LOGIC ================= */
+            const siteHeader = document.querySelector(".site-header");
+            let lastScrollTop = 0;
+
+            if (siteHeader) {
+                window.addEventListener("scroll", function () {
+                    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+                    if (scrollTop > lastScrollTop && scrollTop > 100) {
+                        // Scrolling DOWN
+                        siteHeader.classList.add("hide");
+                        siteHeader.classList.remove("show");
+                    } else {
+                        // Scrolling UP
+                        siteHeader.classList.add("show");
+                        siteHeader.classList.remove("hide");
+                    }
+
+                    lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+                });
+            }
+        })
+        .catch(err => console.error("Header error:", err));
+}
+
+    
 
     /* ================= FOOTER ================= */
     const footer = document.getElementById("footer");

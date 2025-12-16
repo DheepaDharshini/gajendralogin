@@ -11,11 +11,28 @@ body {
     color: #333;
 }
 
-/* HEADER */
+/* ===============================
+   HEADER
+================================ */
 .site-header {
     background-color: #5b2e08;
-    padding: 12px 0;
+    padding: 20px 0;
     width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Hide on scroll down */
+.site-header.hide {
+    transform: translateY(-100%);
+}
+
+/* Show on scroll up */
+.site-header.show {
+    transform: translateY(0);
 }
 
 .header-container {
@@ -27,12 +44,15 @@ body {
     padding: 0 20px;
 }
 
+/* Logo */
 .logo img {
     height: 45px;
     width: auto;
 }
 
-/* Menu */
+/* ===============================
+   MENU
+================================ */
 .nav-menu ul {
     list-style: none;
     display: flex;
@@ -48,7 +68,7 @@ body {
     position: relative;
 }
 
-/* Active underline */
+/* Active & Hover Underline */
 .nav-menu ul li a.active::after,
 .nav-menu ul li a:hover::after {
     content: "";
@@ -60,6 +80,9 @@ body {
     background: #ffffff;
 }
 
+/* ===============================
+   HEADER ICONS
+================================ */
 .header-icons {
     display: flex;
     gap: 25px;
@@ -68,14 +91,16 @@ body {
 .header-icons .icon {
     color: #ffffff;
     font-size: 18px;
+    cursor: pointer;
 }
 
-
-/* Hero Section */
+/* ===============================
+   HERO SECTION
+================================ */
 .hero {
     background: 
         linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
-        url("Images/login.jpg") center/cover no-repeat;
+        url("Images/login.jpg") center / cover no-repeat;
     height: 300px;
     display: flex;
     align-items: center;
@@ -84,32 +109,45 @@ body {
     color: #fff;
 }
 
-
-
-
+/* Hero Text */
 .hero h1 {
     font-size: 36px;
-    margin-bottom:15px;
-    color: #fff;
+    margin-bottom: 15px;
+    color: #ffffff;
 }
 
 .hero p {
     font-size: 16px;
-    color: white;
+    color: #ffffff;
     text-transform: uppercase;
+}
+
+/* ===============================
+   RESPONSIVE (Optional)
+================================ */
+@media (max-width: 768px) {
+    .nav-menu ul {
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
 }
 
 /* Form Container */
 .container {
     display: flex;
     justify-content: center;
-    margin: 50px auto;
+    margin:50px auto;
     max-width: 1000px;
     gap: 50px;
     flex-wrap: wrap;
+
 }
 
 .form-box {
+    margin: 50px 50px;
     padding: 40px;
     flex: 1 1 400px;
     border-right: 2px solid #642E13;   
@@ -182,7 +220,8 @@ button:hover {
     flex: 1 1 300px;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;   
+    justify-content: flex-start;  
+    margin-top:  50px;
 }
 
 
@@ -201,7 +240,7 @@ button:hover {
 
 .password-container .toggle-password {
     position: absolute;
-    top: 50%;
+    top: 40%;
     right: 15px;
     transform: translateY(-50%);
     cursor: pointer;
@@ -785,12 +824,13 @@ body {
 .blog-banner {
     position: relative;
     background: url("images/blogbanner.jpg") center/cover no-repeat;
-    height: 300px;
+    height: 350px;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
     color: #fff;
+    padding-top: 50px;
 }
 
 .banner-overlay {
