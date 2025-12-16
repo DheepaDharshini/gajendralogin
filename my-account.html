@@ -39,12 +39,13 @@
         <p></p>
 
         <ul class="account-menu">
-            <li class="active" onclick="openTab('personal')">Personal Info</li>
-            <li onclick="openTab('address')">Address Book</li>
-            <li onclick="openTab('orders')">My Orders</li>
-            <li onclick="openTab('wishlist')">Wishlist</li>
+            <li class="active" onclick="openTab('personal', this)">Personal Info</li>
+            <li onclick="openTab('address', this)">Address Book</li>
+            <li onclick="openTab('orders', this)">My Orders</li>
+            <li onclick="openTab('wishlist', this)">Wishlist</li>
             <li>Logout</li>
         </ul>
+
     </div>
 
     <!-- CONTENT -->
@@ -169,9 +170,9 @@
             <div class="wishlist-grid">
                 <!-- WISHLIST CARD -->
                 <div class="wishlist-card">
-                    <img src="images/honey.webp" alt="Honey">
+                    <img src="images/laddu.webp" alt="Honey">
 
-                    <h4>Malai Thean</h4>
+                    <h4>Laddu</h4>
                     <p class="price">Rs: 325.00</p>
 
                     <button class="wishlist-btn">Add to Cart</button>
